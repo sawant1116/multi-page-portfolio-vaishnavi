@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Vaishnavi Sawant through an accessible, keyboard-navigable contact form.">
+  <meta name="author" content="Vaishnavi Sawant">
+  <meta name="robots" content="index, follow">
+  <title>Contact | Vaishnavi Sawant</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Vaishnavi Sawant home">Vaishnavi Sawant</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a aria-current="page" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="page-heading" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow">Get in touch</p>
+      <h1 id="page-title">Contact me</h1>
+      <p class="lead">Have a project or opportunity in mind? Send a message using the accessible form below.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="form-title">
+    <div class="container form-layout">
+      <form class="contact-form" id="contact-form" action="#" method="post" novalidate aria-labelledby="form-title">
+        <h2 id="form-title">Send a message</h2>
+        <p id="form-help">All fields marked required must be completed.</p>
+
+        <div class="form-field">
+          <label for="name">Full name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="name-error">
+          <p class="error" id="name-error"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email address <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="email-error">
+          <p class="error" id="email-error"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" required aria-required="true" aria-describedby="message-error"></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+
+        <button class="button" type="submit">Send message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="card" aria-labelledby="contact-details-title">
+        <h2 id="contact-details-title">Contact details</h2>
+        <address>
+          <p><strong>Vaishnavi Sawant</strong></p>
+          <p><a href="mailto:vaishnavisawant1116@gmail.com">vaishnavisawant1116@gmail.com</a></p>
+        </address>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container"><p>&copy; 2026 Vaishnavi Sawant.</p></div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

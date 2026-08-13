@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vaishnavi Sawant's accessible personal portfolio showcasing web development projects, skills, and contact information.">
+  <meta name="author" content="Vaishnavi Sawant">
+  <meta name="robots" content="index, follow">
+  <title>Vaishnavi Sawant | Accessible Web Developer Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Vaishnavi Sawant home">Vaishnavi Sawant</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a aria-current="page" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Accessible • Semantic • User-focused</p>
+        <h1 id="hero-title">Hello, I'm Vaishnavi Sawant.</h1>
+        <p class="lead">I build clean, responsive and accessible web experiences using modern HTML5, CSS and JavaScript.</p>
+        <div class="button-row">
+          <a class="button" href="projects.html">View my projects</a>
+          <a class="button button-secondary" href="contact.html">Contact me</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Portfolio highlights">
+        <h2>Portfolio focus</h2>
+        <ul>
+          <li>Semantic HTML5 structure</li>
+          <li>WCAG-minded accessibility</li>
+          <li>Responsive layouts</li>
+          <li>SEO-friendly pages</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="highlights-title">
+    <div class="container">
+      <h2 id="highlights-title">What I value</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Accessibility</h3>
+          <p>Keyboard-friendly navigation, visible focus states, descriptive labels and meaningful document structure.</p>
+        </article>
+        <article class="card">
+          <h3>Semantic HTML</h3>
+          <p>Landmarks such as header, nav, main, section, article, aside and footer make content easier to understand.</p>
+        </article>
+        <article class="card">
+          <h3>Performance & SEO</h3>
+          <p>Lightweight pages, useful metadata, descriptive titles and logical headings help people and search engines.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Vaishnavi Sawant. Built with semantic HTML5.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
